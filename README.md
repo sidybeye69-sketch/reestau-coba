@@ -17,7 +17,6 @@ Ouvrez `index.html` directement dans un navigateur.
 Pour le servir sur HTTP (recommandé pour les iframes et le chargement des images) :
 
 ```sh
-cd site-simple
 npx serve .
 ```
 
